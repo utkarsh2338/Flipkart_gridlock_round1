@@ -1,0 +1,22 @@
+1. Performed EDA on traffic demand distribution.
+
+2. Observed strong geospatial dependence.
+
+3. Built geohash hierarchy features.
+
+4. Created target encodings using OOF strategy.
+
+5. Constructed spatial aggregation statistics:
+   - gh5 mean demand
+   - gh6 mean demand
+   - gh5-hour demand
+   - gh5-road demand
+
+6. Created traffic clusters:
+   - Low demand regions
+   - Medium demand regions
+   - High demand regions
+
+7. Trained specialized CatBoost models for each cluster.
+
+8. Generated predictions and merged outputs into final submission.

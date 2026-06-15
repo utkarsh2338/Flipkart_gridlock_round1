@@ -1,0 +1,5 @@
+Day,Step,Features Added,LB Score,Notes
+1,Baseline,Raw Features,80.24,Initial submission
+2,Geohash Features,Target Encoding,85.63,Large improvement
+3,Region Models,Regional CatBoost,89.37,Best pre-spatial score
+4,Spatial Aggregates,gh5 gh6 aggregates,90.77,Current best

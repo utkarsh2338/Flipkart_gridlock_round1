@@ -1,0 +1,12 @@
+| date | step      | features_added    | CV_R2 | LB_score | notes                                             |
+| ---- | --------- | ----------------- | ----- | -------- | ------------------------------------------------- |
+| Day1 | EDA_setup | raw_data_analysis | NA    | NA       | confirmed skew, RoadType strong, duplicates found |
+| Day1 | debugging | gh5_gh6_fix       | NA    | NA       | fixed train/test feature mismatch |
+| Day1 | baseline_lgbm | raw_features + label_encoding + temporal_split | 0.7443 | TBD      | surprisingly strong baseline |
+| Day1 | baseline_lgbm | raw_features + label_encoding + temporal_split | 0.7443 | 80.24    | leaderboard much stronger than CV |
+| Day2 | geohash_features | target_encoding + geo_stats + geo_hour | 0.7689 | TBD      | geo_hour_mean became dominant feature |
+| Day2 | geohash_features | target_encoding + geo_stats + geo_hour | 0.7689 | 85.63    | massive LB jump, geo_hour_mean dominant |
+| Day3 | temporal_interactions | cyclical + interaction features | 0.7753 | 85.66    | CV improved but LB nearly flat |
+| Day4 | ensemble_v1 | LGB + XGB + CAT | 0.7745 | NA       | XGBoost weakened ensemble |
+| Day4 | weighted_blend_v1 | 70% CatBoost + 30% LGBM | 0.7879 | 86.35    | CatBoost strongest, suspected TE leakage |
+| Day5 | true_oof_encoding | leakage-safe target encoding | TBD   | 87.03    | biggest post-Step3 improvement |
